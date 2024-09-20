@@ -1,1 +1,1 @@
-To be filled as a Clustering Page Guidebook / Page
+To be filled as a Clustering Guidebook
